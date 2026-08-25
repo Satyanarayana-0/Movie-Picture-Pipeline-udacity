@@ -16,7 +16,6 @@ jobs:
     defaults:
       run:
         working-directory: starter/frontend
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -38,7 +37,6 @@ jobs:
     defaults:
       run:
         working-directory: starter/frontend
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -63,7 +61,6 @@ jobs:
     defaults:
       run:
         working-directory: starter/frontend
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
