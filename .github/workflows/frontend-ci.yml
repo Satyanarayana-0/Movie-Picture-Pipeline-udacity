@@ -1,12 +1,14 @@
 name: Frontend CI
 
 on:
+  push:
+    branches:
+      - master
+
   pull_request:
     branches:
-      - main
-    paths:
-      - "starter/frontend/**"
-      - ".github/workflows/frontend-ci.yml"
+      - master
+
   workflow_dispatch:
 
 jobs:
