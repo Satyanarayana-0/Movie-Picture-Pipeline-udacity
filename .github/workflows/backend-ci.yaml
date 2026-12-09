@@ -1,14 +1,10 @@
 
-name: Backend CI
+name: Backend Continuous Integration
 
 on:
-  push:
-    branches:
-      - master
-
   pull_request:
     branches:
-      - master
+      - main
     paths:
       - "starter/backend/**"
 
@@ -35,7 +31,6 @@ jobs:
       - name: Install pipenv
         run: pip install pipenv
 
-      # FIX 1: Prevent uWSGI compiler errors
       - name: Configure compiler compatibility
         run: echo "CFLAGS=-Wno-error=incompatible-pointer-types" >> "$GITHUB_ENV"
 
@@ -65,7 +60,6 @@ jobs:
       - name: Install pipenv
         run: pip install pipenv
 
-      # FIX 2: Prevent uWSGI compiler errors
       - name: Configure compiler compatibility
         run: echo "CFLAGS=-Wno-error=incompatible-pointer-types" >> "$GITHUB_ENV"
 
