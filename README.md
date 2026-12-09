@@ -406,6 +406,8 @@ kustomize edit set image backend=<ECR_REPO_URL>:<NEW_TAG_HERE>
 # Apply the manifests to the cluster
 kustomize build | kubectl apply -f -
 ```
+### Environment notes:
+Kubernetes 1.35 and Amazon Linux 2023 were used because the original Kubernetes 1.29 configuration was outdated. Temporary Udacity AWS credentials were configured securely through GitHub Actions Secrets due to the lab's IAM policy restrictions.
 
 ## License
 
