@@ -1,0 +1,8 @@
+Frontend URL:
+http://a5d867d32793b4500a6a6503d4c94c34-1546309796.us-east-1.elb.amazonaws.com
+
+Backend API URL:
+http://a151d23bfee4547af8d1b8b028eac83e-1461669566.us-east-1.elb.amazonaws.com/movies/
+
+GitHub repository:
+https://github.com/Satyanarayana-0/Movie-Picture-Pipeline-udacity
